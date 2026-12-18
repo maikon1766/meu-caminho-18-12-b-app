@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Meu Caminho</title>
+<link rel="stylesheet" href="css/app.css">
+  <!-- PWA:inicio (gerado pelo Mini SK — pode refazer no painel 📱 PWA) -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#f3f5f9">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Meu Caminho">
+  <link rel="icon" href="favicon.ico" sizes="any">
+  <link rel="icon" href="icons/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="icons/apple-touch-icon.png">
+  <script>
+    if ('serviceWorker' in navigator && location.protocol.indexOf('http') === 0) {
+      addEventListener('load', function () { navigator.serviceWorker.register('service-worker.js').catch(function (e) { console.warn('Service worker:', e); }); });
+    }
+  </script>
+  <!-- PWA:fim -->
+</head>
+<body>
+<header class="topo"><b>🌱 Meu Caminho</b><span class="ver" id="versao"></span></header>
+<main id="palco"></main>
+<nav class="abas" id="abas"></nav>
+<div id="toast"></div>
+<script src="js/00-nucleo.js"></script>
+<script src="js/05-dados.js"></script>
+<script src="js/10-hoje.js"></script>
+<script src="js/20-conversar.js"></script>
+<script src="js/30-roteiro.js"></script>
+<script src="js/40-consultas.js"></script>
+<script src="js/50-progresso.js"></script>
+<script src="js/60-ajuda.js"></script>
+<script src="js/99-iniciar.js"></script>
+</body>
+</html>
